@@ -1,3 +1,6 @@
+Họ và tên: Trần Kim Đức
+MSV: N26DTCN042
+Lớp: CNTT1
 # Kết quả kiểm tra phông chữ (N4)
 
 ## 1. Số tệp phông thẻ Network tải về ở mỗi trang
